@@ -1,5 +1,3 @@
-### FarmasのWiki
-
 * ブランチ名：feature/iss（issueの番号）
 
 ## 命名規則
